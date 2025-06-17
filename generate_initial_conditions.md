@@ -1,7 +1,3 @@
-Sure! Here's a more concise version of the Markdown document:
-
----
-
 # `generate_initial_conditions` Function
 
 ## Purpose
@@ -30,4 +26,3 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 
 * `RuntimeError` if the optimizer fails.
 
----
