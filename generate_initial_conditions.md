@@ -1,4 +1,4 @@
-# `generate_initial_conditions` Function
+# `generate_initial_conditions` (function)
 
 ## Purpose
 
