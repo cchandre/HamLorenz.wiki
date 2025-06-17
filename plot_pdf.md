@@ -4,12 +4,6 @@
 
 Plots the probability density function (PDF) of the system state `X` and its transformed version `Y = φ(X)`, comparing them with a Gaussian fit.
 
-## Signature
-
-```python
-def plot_pdf(self, sol)
-```
-
 ## Parameters
 
 * `sol`: A `solve_ivp` solution object containing the time evolution of the system.
