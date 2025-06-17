@@ -4,12 +4,6 @@
 
 Removes the translational symmetry (e.g., phase drift) from a state vector by aligning its Fourier phases.
 
-## Signature
-
-```python
-def desymmetrize(self, vec)
-```
-
 ## Parameters
 
 * `vec`: A 1D or 2D array representing the system state(s) over space (axis 0) and optionally time or ensemble (axis 1).
