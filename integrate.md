@@ -1,3 +1,5 @@
+# `integrate` (function)
+
 ## Purpose
 
 Integrates the system's equations of motion from time `0` to `tf` using either standard or custom numerical solvers.
