@@ -8,10 +8,10 @@ for $n=0,\ldots,N-1$
 
 Here are the main parameters of the model:
 
-- `N` : number of spatial nodes in the Hamiltonian Lorenz model. We assume periodic boundary boundary conditions. 
-- `K` : length of spatial correlation (integer)
-- `xi` : coefficients associated with the spatial correlation (list of *K* floats)
-- `f` : function defining the model
+- *N* : number of spatial nodes in the Hamiltonian Lorenz model. We assume periodic boundary boundary conditions. 
+- *K* : length of spatial correlation (integer)
+- $\xi$ : coefficients associated with the spatial correlation (list of *K* floats)
+- $f$ : function defining the model
 
 Reference: Fedele, Chandre, Horvat and Žagar, *Hamiltonian Lorenz-like models*, Physica D 472, 134494 (2025)
 
