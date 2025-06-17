@@ -14,7 +14,7 @@ This function performs the following steps:
 
 1. Computes the **Fast Fourier Transform (FFT)** of the input vector along the spatial axis.
 2. Extracts and unwraps the phase of the first non-zero Fourier mode to determine the global phase shift.
-3. Constructs a **phase correction factor** using the wavenumbers (`ki`) from `fftfreq`.
+3. Constructs a **phase correction factor** using the wavenumbers from `fftfreq`.
 4. Applies the phase correction in Fourier space to eliminate the symmetry-induced shift.
 5. Transforms back to physical space using the **inverse FFT**, returning only the real part.
 
@@ -24,6 +24,5 @@ This function performs the following steps:
 
 ## Notes
 
-* `self.N` must be the spatial size of the system.
 * Assumes periodic boundary conditions.
 * Useful for analyzing dynamics in a co-moving frame or computing quantities like symmetry-reduced Lyapunov exponents.
