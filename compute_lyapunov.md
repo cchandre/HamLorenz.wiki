@@ -4,12 +4,6 @@
 
 Estimates the full spectrum of Lyapunov exponents for a dynamical system by integrating its variational equations over time with periodic re-orthonormalization.
 
-## Signature
-
-```python
-def compute_lyapunov(self, tf, x0, reortho_dt, tol=1e-8, method='RK45', plot=True)
-```
-
 ## Parameters
 
 * `tf`: Total integration time.
