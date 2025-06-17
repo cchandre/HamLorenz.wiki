@@ -4,7 +4,7 @@ The equations of motion for the Hamiltonian Lorenz model are
 
 $$\frac{\mathrm{d} X_n}{\mathrm{d} t} = f(X_n) \sum_{k=1}^K \xi_k \left(X_{n+k}f(X_{n+k}) - X_{n-k}f(X_{n-k}) \right),$$ 
 
-for $n=0,\ldots,N-1$
+for $n=0,\ldots,N-1$ (with periodic boundary conditions $X_{n+N}=X_n$)
 
 Here are the main parameters of the model:
 
