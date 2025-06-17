@@ -1,4 +1,4 @@
-# `desymmetrize` Function
+# `desymmetrize` (function)
 
 ## Purpose
 
