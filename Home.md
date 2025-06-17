@@ -16,15 +16,13 @@ Here are the main parameters of the model:
 Reference: 
 
 ```bibtex
-@article{FEDELE2025134494,
+@article{HamLorenz,
 title = {Hamiltonian Lorenz-like models},
+author = {Francesco Fedele and Cristel Chandre and Martin Horvat and Nedjeljka Žagar},
 journal = {Physica D: Nonlinear Phenomena},
 volume = {472},
 pages = {134494},
 year = {2025},
-issn = {0167-2789},
 doi = {https://doi.org/10.1016/j.physd.2024.134494},
-url = {https://www.sciencedirect.com/science/article/pii/S0167278924004445},
-author = {Francesco Fedele and Cristel Chandre and Martin Horvat and Nedjeljka Žagar},
 }
 ```
