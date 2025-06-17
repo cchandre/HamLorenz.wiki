@@ -13,6 +13,8 @@ Here are the main parameters of the model:
 - $\xi$ : coefficients associated with the spatial correlation (list of *K* floats)
 - $f$ : function defining the model
 
+The model is defined on an energy surface $E=\sum_{n=0}^N \frac{X_n^2}{2}$. It has a number of Casimir invariants (depending on the values of $N$, $K$ and $\xi$); among them is $C=\sum_{n=0}^N \phi(X_n)$ where $\phi$ is such that $f(x) \phi'(x)=1$.
+
 Reference: Fedele, Chandre, Horvat and Žagar, *Hamiltonian Lorenz-like models*, Physica D 472, 134494 (2025)
 
 ```bibtex
