@@ -4,12 +4,6 @@
 
 Saves the results of a simulation to a `.mat` file compatible with MATLAB.
 
-## Signature
-
-```python
-def save2matlab(self, sol, filename='data')
-```
-
 ## Parameters
 
 * `sol`: Solution object returned by an ODE solver (e.g., `solve_ivp`), containing time and state arrays.
