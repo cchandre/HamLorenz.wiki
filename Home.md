@@ -8,7 +8,7 @@ for $n=0,\ldots,N-1$ (with periodic boundary conditions $X_{n+N}=X_n$)
 
 Here are the main parameters of the model:
 
-- *N* : number of spatial nodes in the Hamiltonian Lorenz model. We assume periodic boundary boundary conditions. 
+- *N* : number of spatial nodes in the Hamiltonian Lorenz model 
 - *K* : length of spatial correlation (integer)
 - $\xi$ : coefficients associated with the spatial correlation (list of *K* floats)
 - $f$ : function defining the model
