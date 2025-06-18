@@ -7,8 +7,9 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 ## Parameters
 
 * `N`: Dimension of the state vector.
-* `energy`: Desired energy (default: `1`).
-* `casimirs`: Single value or array of Casimir targets (default: `0`).
+* `energy`: Desired energy (default: 1).
+* `casimirs`: Single value or array of Casimir targets (default: 0).
+* `ntry`: maximum numbers of trials before an error is generated (default: 5)
 
 ## How It Works
 
@@ -24,5 +25,5 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 
 ## Raises
 
-* `RuntimeError` if the optimizer fails.
+* `RuntimeError` if the optimizer fails `ntry` times.
 
