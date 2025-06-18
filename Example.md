@@ -1,3 +1,10 @@
+The file [example1.py](https://github.com/cchandre/HamLorenz/blob/main/example1.py) computes the solution of a cubic Hamiltonian Lorenz model with *N*=100 nodes and plots the time series. 
+
+The file [example2.py](https://github.com/cchandre/HamLorenz/blob/main/example2.py) computes and plots the Poincaré section of a cubic Hamiltonian Lorenz model with *N*=6 nodes.
+
+The file [example3.py](https://github.com/cchandre/HamLorenz/blob/main/example3.py) computes the Lyapunov exponents of a cubic Hamiltonian Lorenz model with *N*=100 nodes and plots the time series.
+
+
 ```python
 from hamlorenz import HamLorenz
 
@@ -9,11 +16,7 @@ hl = HamLorenz(N)
 
 x0 = hl.generate_initial_conditions(N, energy=25, casimirs=[24.8, 22.7])
 
-sol = hl.integrate(tf, x0, t_eval=np.arange(tf), method='BM4', step=1e-1)
+sol = hl.integrate(ft, x0, t_eval=np.arange(tf), method='BM4', step=1e-1)
 
 hl.plot_timeseries(sol)
-
-hl.plot_pdf(sol)
-
-hl.save2matlab(sol, filename='testdata')
 ```
