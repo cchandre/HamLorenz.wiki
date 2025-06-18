@@ -1,0 +1,1 @@
+HamLorenz is developed under BSD 2-Clause License, Copyright(c) 2025    &nbsp; &nbsp; &nbsp;      <cristel.chandre@cnrs.fr>
