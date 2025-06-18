@@ -2,7 +2,7 @@ The file [example1.py](https://github.com/cchandre/HamLorenz/blob/main/example1.
 
 The file [example2.py](https://github.com/cchandre/HamLorenz/blob/main/example2.py) computes and plots the Poincaré section of a cubic Hamiltonian Lorenz model with *N*=6 nodes.
 
-The file [example3.py](https://github.com/cchandre/HamLorenz/blob/main/example3.py) computes the Lyapunov exponents of a cubic Hamiltonian Lorenz model with *N*=100 nodes and plots the time series.
+The file [example3.py](https://github.com/cchandre/HamLorenz/blob/main/example3.py) computes the Lyapunov exponents of a cubic Hamiltonian Lorenz model with *N*=100 nodes.
 
 
 ```python
