@@ -1,4 +1,4 @@
-# `compute_lyapunov` Function
+# `compute_lyapunov` (function)
 
 ## Purpose
 
