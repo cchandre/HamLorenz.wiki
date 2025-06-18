@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Estimates the full spectrum of Lyapunov exponents for a dynamical system by integrating its variational equations over time with periodic re-orthonormalization.
+Estimates the full spectrum of Lyapunov exponents for a Hamiltonian Lorenz model by integrating its variational equations over time with periodic re-orthonormalization.
 
 ## Parameters
 
@@ -17,7 +17,6 @@ Estimates the full spectrum of Lyapunov exponents for a dynamical system by inte
 
 1. Initialize the orthonormal matrix `Q` and zero vector `lyap_sum`.
 2. At each step:
-
    * Integrate the combined system and tangent dynamics (`z_dot`) over `reortho_dt`.
    * Extract the evolved tangent vectors and apply QR decomposition.
    * Accumulate the logarithms of the absolute values of the diagonal entries of `R`.
@@ -29,11 +28,10 @@ Estimates the full spectrum of Lyapunov exponents for a dynamical system by inte
 
 ## Features
 
-* Displays runtime and symmetry check error (`λᵢ + λ_{N−i+1}`).
+* Displays runtime and symmetry check error (maximum of $\vert λ_i + λ_{N−i+1}\vert$).
 * Optionally plots the Lyapunov spectrum.
 
 ## Notes
 
 * Uses QR decomposition to maintain orthogonality of perturbation vectors.
-* Assumes `self.z_dot` is defined to evolve both state and tangent dynamics.
 
