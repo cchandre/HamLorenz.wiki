@@ -1,4 +1,4 @@
-# `save2matlab` Function
+# `save2matlab` (function)
 
 ## Purpose
 
