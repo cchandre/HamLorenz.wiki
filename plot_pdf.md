@@ -1,4 +1,4 @@
-# `plot_pdf` Function
+# `plot_pdf` (function)
 
 ## Purpose
 
@@ -6,7 +6,7 @@ Plots the probability density function (PDF) of the system state `X` and its tra
 
 ## Parameters
 
-* `sol`: A `solve_ivp` solution object containing the time evolution of the system.
+* `sol`: A `OdeSolution` solution object (such as returned by `solve_ivp` or `solve_ivp_symp`) containing the time evolution of the system.
 
 ## Description
 
@@ -22,7 +22,6 @@ This function performs the following steps:
 * KDE estimates for `X` and `Y`.
 * Dashed red line for the Gaussian fit of `X`.
 * Log-scaled y-axis ranging from `1e-4` to `1`.
-* Labeled axes and legend.
 
 ## Notes
 
