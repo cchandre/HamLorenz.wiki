@@ -16,8 +16,8 @@ Integrates the system's equations of motion from time `0` to `tf` using either s
 
 ## Method Selection
 
-* **Standard methods** (`solve_ivp`): If `method` is in `ivp.METHODS`, use SciPy’s `solve_ivp` with `self.x_dot`.
-* **Custom symmetric methods** (`solve_ivp_symp`, `solve_ivp_sympext`):
+* **Standard methods** (`solve_ivp`): If `method` is in `ivp.METHODS`, use SciPy’s `solve_ivp`.
+* **Custom symplectic methods** (`solve_ivp_symp`, `solve_ivp_sympext`):
 
   * If `len(x)` is divisible by `K + 1`, use a symplectic solver with internal functions `_chi` and `_chi_star`.
   * Otherwise, set up an auxiliary Hamiltonian system and integrate its transformed state, applying inverse transformation to the output.
@@ -30,6 +30,7 @@ Integrates the system's equations of motion from time `0` to `tf` using either s
 
 * Computes integration error relative to the initial state.
 * Prints the runtime of the integration process.
+* More information on the custom symplectic integrators is available at [pyhamsys](https://github.com/cchandre/pyhamsys)
 
 ## Raises
 
