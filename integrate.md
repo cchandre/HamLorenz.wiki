@@ -22,6 +22,10 @@ Integrates the system's equations of motion from time `0` to `tf` using either s
   * If `len(x)` is divisible by `K + 1`, use a symplectic solver with internal functions `_chi` and `_chi_star`.
   * Otherwise, set up an auxiliary Hamiltonian system and integrate its transformed state, applying inverse transformation to the output.
 
+Methods include:
+* For `solve_ivp`: 'RK23', 'RK45', 'DOP853', 'Radau', 'BDF', 'LSODA'
+* For `solve_ivp_symp` and `solve_ivp_sympext`: 'Verlet', 'FR', 'BM4' (recommended), 'BM6'. See [pyhamsys](https://github.com/cchandre/pyhamsys) for more details. 
+
 ## Outputs
 
 * `sol`: A `Bunch` object (as returned by `solve_ivp`), containing `t`, `y`, and optionally `t_events` and `y_events`.
