@@ -2,7 +2,9 @@ A custom Hamiltonian Lorenz model can be defined by specifying `f` or `phi` (or 
 ```python
 hl = HamLorenz(100, phi=sp.sinh(x))
 ```
-If specified, these functions should be [SymPy](https://www.sympy.org/en/index.html) expressions. 
+If specified, these functions should be [SymPy](https://www.sympy.org/en/index.html) expressions. The numerical code needs to determine the inverse of the function $\phi$. This inverse is computed in the following way:
+* First, SymPy tries to compute the inverse using SymPy's `solve`; if several branches are present, the user is invited to select which branch will be used in the computation.
+* If SymPy fails to determine the inverse, the inverse of $\phi$ is computed numerically using SciPy's `root_scalar` with Newton's method. In this case, the numerical computation is much slower than the analytical determination of the inverse. 
 
 ## Notes
 
