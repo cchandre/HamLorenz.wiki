@@ -4,9 +4,12 @@ The file [example2.py](https://github.com/cchandre/HamLorenz/blob/main/example2.
 
 The file [example3.py](https://github.com/cchandre/HamLorenz/blob/main/example3.py) computes the Lyapunov exponents of a cubic Hamiltonian Lorenz model with *N*=100 nodes.
 
+The file [example4.py](https://github.com/cchandre/HamLorenz/blob/main/example4.py) computes the solution of a custom Hamiltonian Lorenz model with *N*=100 nodes, defined by $\phi(x)=\sinh(x)$.
+
 
 ```python
 from hamlorenz import HamLorenz
+import numpy as np
 
 N = 100
 
