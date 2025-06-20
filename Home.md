@@ -15,8 +15,6 @@ Here are the main parameters of the model:
 
 The model is defined on an energy surface $E=\sum_{n=0}^N \frac{X_n^2}{2}$. It has a number of Casimir invariants (depending on the values of $N$, $K$ and $\xi$); among them is $C=\sum_{n=0}^N \phi(X_n)$ where $\phi$ is such that $f(x) \phi\prime(x)=1$.
 
-By default, the model uses a cubic nonlinearity defined by $\phi(x)=x+x^3/3$ which implies $f(x)=1/(1+x^2)$. To define a custom model, you can provide alternative functions for `phi` and/or `f` when initializing an instance of the HamLorenz class. These functions should be implemented as SymPy expressions.
-
 ### Reference
 
 For a full mathematical formulation and analysis of these models, see:
