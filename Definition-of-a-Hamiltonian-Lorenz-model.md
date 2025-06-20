@@ -6,7 +6,7 @@ A custom **Hamiltonian Lorenz** model can be defined by specifying either `f`, `
 hl = HamLorenz(100, phi=sp.sinh(x))
 ```
 
-If provided, `f` and `phi` must be [SymPy](https://www.sympy.org/en/index.html) expressions. The model requires computing the inverse of the function \(\phi\). This is done in two steps:
+If provided, `f` and `phi` must be [SymPy](https://www.sympy.org/en/index.html) expressions. The model requires computing the inverse of the function $\phi$. This is done in two steps:
 
 1. **Symbolic inversion**:  
    SymPy first attempts to compute the inverse using `sympy.solve`.  
@@ -23,7 +23,7 @@ If provided, `f` and `phi` must be [SymPy](https://www.sympy.org/en/index.html) 
 - The **default model** uses a cubic nonlinearity: $\phi(x) = x + \frac{x^3}{3}$.
 - If only `f` is specified, the code symbolically computes the corresponding `phi` using SymPy before converting it to a NumPy function.
 - Likewise, if only `phi` is specified, `f` is derived symbolically.
-- If both are provided, the code checks their consistency, ensuring that $f(x)\,\phi\prime(x) = 1$.
+- If both are provided, the code checks their consistency, ensuring that $f(x)\phi\prime(x) = 1$.
 
 ---
 
