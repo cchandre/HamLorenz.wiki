@@ -10,7 +10,7 @@
 
 [PDFs](https://github.com/cchandre/HamLorenz/wiki/plot_pdf)
 
-[Poincaré sections]()
+[Poincaré sections](https://github.com/cchandre/HamLorenz/wiki/Poincar%C3%A9-sections)
 
 [Lypanunov spectrum](https://github.com/cchandre/HamLorenz/wiki/compute_lyapunov)
 
