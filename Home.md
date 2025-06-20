@@ -1,6 +1,6 @@
 Welcome to the HamLorenz wiki!
 
-The equations of motion for the Hamiltonian Lorenz model are
+The equations of motion for a Hamiltonian Lorenz model are
 
 $$\frac{\mathrm{d} X_n}{\mathrm{d} t} = f(X_n) \sum_{k=1}^K \xi_k \left(X_{n+k}f(X_{n+k}) - X_{n-k}f(X_{n-k}) \right),$$ 
 
