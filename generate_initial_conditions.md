@@ -15,8 +15,8 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 
 1. Creates a random normalized vector scaled to match the target energy.
 2. Sets up equality constraints:
-   * `self.hamiltonian(x) == energy`
-   * `self.casimir(x, k) == casimirs[k]` for each `k`
+   * `self.hamiltonian(x) == energy`, i.e., $H(x)=\sum_{n=0}^{N-1} x_n^2/2 = E$ 
+   * `self.casimir(x, k) == casimirs[k]` for each `k`, i.e., $C(x)=\sum_{n=0}^{N-1} a_n\phi(x_n)=C_k$, where the coefficients $a_n$ are given by the function [`determine_casimirs`](https://github.com/cchandre/HamLorenz/wiki/determine_casimirs).
 3. Uses `scipy.optimize.minimize` with method `'SLSQP'` to project the random vector onto the constraint surface.
 
 ## Returns
