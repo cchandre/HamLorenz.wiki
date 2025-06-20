@@ -2,6 +2,8 @@
 
 [Definition of a Hamiltonian Lorenz model](https://github.com/cchandre/HamLorenz/wiki/Definition-of-a-Hamiltonian-Lorenz-model)
 
+[Casimir invariants](https://github.com/cchandre/HamLorenz/wiki/determine_casimirs)
+
 [Integration of a Hamiltonian Lorenz model](https://github.com/cchandre/HamLorenz/wiki/integrate)
 
 [Hovmöller diagrams](https://github.com/cchandre/HamLorenz/wiki/plot_timeseries)
