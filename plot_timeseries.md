@@ -1,4 +1,4 @@
-# `plot_timeseries` Function
+# `plot_timeseries` (function)
 
 ## Purpose
 
@@ -6,31 +6,22 @@ Visualizes the spatiotemporal evolution of the system state and its desymmetrize
 
 ## Parameters
 
-* `sol`: A `solve_ivp` solution object containing the system's time evolution data.
+* `sol`: A `OdeSolution` solution object (such as returned by `solve_ivp` or `solve_ivp_symp`) containing the system's time evolution data.
 
 ## Description
 
 This function generates two **Hovmöller diagrams**:
 
 1. The raw time series of the system variable $X_n(t)$
-2. A **desymmetrized** version using `self.desymmetrize`
+2. A **desymmetrized** version using `desymmetrize`
 
 Both diagrams:
 
-* Show spatial index $n$ on the x-axis and time $t$ on the y-axis (reversed, i.e., later times appear at the top).
+* Show spatial index $n$ on the x-axis and time $t$ on the y-axis.
 * Use a diverging colormap (`'RdBu_r'`) to highlight positive and negative values.
-
-## Layout
-
-* Uses `matplotlib.gridspec` to create a 4-column layout:
-
-  * Left and right columns for **colorbars**
-  * Middle columns for the **original** and **desymmetrized** fields
-* Colorbars are labeled with $X_n(t)$
 
 ## Notes
 
-* `self.N` defines the spatial dimension.
 * The desymmetrization is useful to uncover underlying coherent structures by removing global symmetries.
 
 ## Output
