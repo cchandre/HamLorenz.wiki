@@ -13,7 +13,7 @@ Visualizes the spatiotemporal evolution of the system state and its desymmetrize
 This function generates two **Hovmöller diagrams**:
 
 1. The raw time series of the system variable $X_n(t)$
-2. A **desymmetrized** version using `desymmetrize`
+2. A **desymmetrized** version using [`desymmetrize`](https://github.com/cchandre/HamLorenz/wiki/desymmetrize)
 
 Both diagrams:
 
