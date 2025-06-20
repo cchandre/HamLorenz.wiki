@@ -29,7 +29,7 @@ If provided, `f` and `phi` must be [SymPy](https://www.sympy.org/en/index.html) 
 
 ### Correlation in the Model
 
-Correlation is introduced through a **correlation length** $K$ and a **coefficient vector** $ (\xi_1, \ldots, \xi_K) $.  
+Correlation is introduced through a **correlation length** $K$ and a **coefficient vector** ($\xi_1$,..., $\xi_{K}$).  
 By default:  
 - $ K = 1 $  
 - $ \xi = 1 $
