@@ -1,10 +1,10 @@
-The file [example1.py](https://github.com/cchandre/HamLorenz/blob/main/example1.py) computes the solution of a cubic Hamiltonian Lorenz model with *N*=100 nodes and plots the time series. 
+The file [example1.py](https://github.com/cchandre/HamLorenz/blob/main/Examples/example1.py) computes the solution of a cubic Hamiltonian Lorenz model with *N*=100 nodes and plots the time series. 
 
-The file [example2.py](https://github.com/cchandre/HamLorenz/blob/main/example2.py) computes and plots the Poincaré section of a cubic Hamiltonian Lorenz model with *N*=6 nodes.
+The file [example2.py](https://github.com/cchandre/HamLorenz/blob/main/Examples/example2.py) computes and plots the Poincaré section of a cubic Hamiltonian Lorenz model with *N*=6 nodes.
 
-The file [example3.py](https://github.com/cchandre/HamLorenz/blob/main/example3.py) computes the Lyapunov exponents of a cubic Hamiltonian Lorenz model with *N*=100 nodes.
+The file [example3.py](https://github.com/cchandre/HamLorenz/blob/main/Examples/example3.py) computes the Lyapunov exponents of a cubic Hamiltonian Lorenz model with *N*=100 nodes.
 
-The file [example4.py](https://github.com/cchandre/HamLorenz/blob/main/example4.py) computes the solution of a custom Hamiltonian Lorenz model with *N*=100 nodes, defined by $\phi(x)=\sinh(x)$.
+The file [example4.py](https://github.com/cchandre/HamLorenz/blob/main/Examples/example4.py) computes the solution of a custom Hamiltonian Lorenz model with *N*=100 nodes, defined by $\phi(x)=\sinh(x)$.
 
 
 ```python
