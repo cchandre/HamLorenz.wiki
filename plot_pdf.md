@@ -25,7 +25,5 @@ This function performs the following steps:
 
 ## Notes
 
-* `self.N` must be defined as the number of spatial points.
-* `self.phi` is a transformation function defined by the class.
 * Useful for checking non-Gaussian features or symmetry properties of the system's state distribution.
 
