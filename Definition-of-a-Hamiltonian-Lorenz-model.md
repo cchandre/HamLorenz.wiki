@@ -1,26 +1,41 @@
-A custom Hamiltonian Lorenz model can be defined by specifying `f` or `phi` (or both, if compatible) in the arguments of the element of the class. For instance:
+### Custom Hamiltonian Lorenz Models
+
+A custom **Hamiltonian Lorenz** model can be defined by specifying either `f`, `phi`, or both (if they are mathematically compatible, i.e., $f(x)\phi\prime(x)=1$) when creating an instance of the class. For example:
+
 ```python
 hl = HamLorenz(100, phi=sp.sinh(x))
 ```
-If specified, these functions should be [SymPy](https://www.sympy.org/en/index.html) expressions. The numerical code needs to determine the inverse of the function $\phi$. This inverse is computed in the following way:
-* First, SymPy tries to compute the inverse using SymPy's `solve`; if several branches are present, the user is invited to select which branch will be used in the computation.
-* If SymPy fails to determine the inverse, the inverse of $\phi$ is computed numerically using SciPy's `root_scalar` with Newton's method. In this case, the numerical computation is much slower than the analytical determination of the inverse. 
 
-## Notes
+If provided, `f` and `phi` must be [SymPy](https://www.sympy.org/en/index.html) expressions. The model requires computing the inverse of the function \(\phi\). This is done in two steps:
 
-* A default model is defined by a cubic `phi`, i.e., $\phi(x)=x+x^3/3$.
-* If only `f` is specified, `phi` is computed symbolically using SymPy before it is mapped into a NumPy function.
-* Vice-versa, if only `phi` is specified, `f` is computed symbolically using SymPy before it is mapped into a NumPy function.
-* If both `f` and `phi` are specified, the code checks if they are compatible, i.e., if $f(x)\phi\prime(x)=1$.
+1. **Symbolic inversion**:  
+   SymPy first attempts to compute the inverse using `sympy.solve`.  
+   - If multiple branches are found, the user is prompted to choose which one to use.
+
+2. **Numerical fallback**:  
+   If symbolic inversion fails, the inverse is computed numerically using SciPy’s `root_scalar` with Newton’s method.  
+   - **Note**: This numerical method is significantly slower than symbolic inversion.
 
 ---
 
-Correlation within the Hamiltonian Lorenz model is defined through a correlation length $K$ and a vector of coefficients $(\xi_1, \ldots,\xi_k)$.   
-By default, $K=1$ and $\xi=1$. 
+### Notes
 
-## Notes
+- The **default model** uses a cubic nonlinearity: $\phi(x) = x + \frac{x^3}{3}$.
+- If only `f` is specified, the code symbolically computes the corresponding `phi` using SymPy before converting it to a NumPy function.
+- Likewise, if only `phi` is specified, `f` is derived symbolically.
+- If both are provided, the code checks their consistency, ensuring that $f(x)\,\phi\prime(x) = 1$.
 
-* If the length of `xi` is smaller than `K`, the array `xi` is changed to an array of length `K` with identical values $\xi_1$. A UserWarning is generated. 
-* If the length of `xi` is larger than `K`, the array `xi` is truncated to its `K` first values. A UserWarning is generated.
+---
 
+### Correlation in the Model
+
+Correlation is introduced through a **correlation length** $K$ and a **coefficient vector** $ (\xi_1, \ldots, \xi_K) $.  
+By default:  
+- $ K = 1 $  
+- $ \xi = 1 $
+
+#### Notes
+
+- If `xi` has fewer than `K` elements, it is automatically expanded to length `K` by repeating $\xi_1$. A `UserWarning` is issued.
+- If `xi` has more than `K` elements, it is truncated to the first `K` entries. A `UserWarning` is also issued in this case.
 
