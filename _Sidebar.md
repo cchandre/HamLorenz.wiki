@@ -14,4 +14,6 @@
 
 [Lypanunov spectrum](https://github.com/cchandre/HamLorenz/wiki/compute_lyapunov)
 
+[Save results](https://github.com/cchandre/HamLorenz/wiki/save2matlab)
+
 [Examples](https://github.com/cchandre/HamLorenz/wiki/Examples)
