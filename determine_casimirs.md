@@ -6,7 +6,7 @@ The `determine_casimirs` method computes the **Casimir invariants** associated w
 
 ---
 
-## Inputs (via `self`)
+## Inputs (via the instance of the class `HamLorenz`)
 
 | Attribute   | Description                                                         |
 |-------------|---------------------------------------------------------------------|
