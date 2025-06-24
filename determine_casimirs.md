@@ -8,15 +8,15 @@ The `determine_casimirs` method computes the **Casimir invariants** associated w
 
 ## Inputs (via `self`)
 
-| Attribute        | Description                                                                 |
-|------------------|-----------------------------------------------------------------------------|
-| `self.N`         | Number of degrees of freedom; defines the size of the matrix $J$.       |
-| `self.K`         | Interaction range in the Poisson bracket (finite difference width).         |
-| `self.xi`        | List or array of $K$ coupling coefficients (length `K`).                |
+| Attribute   | Description                                                         |
+|-------------|---------------------------------------------------------------------|
+| `N`         | number of spatial nodes (defines the size of the matrix $J$).       |
+| `K`         | length of spatial correlation.                                      |
+| `xi`        | coefficients associated with the spatial correlation  (length `K`). |
 
 ---
 
-## ⚙️ Internal Components
+## Internal Components
 
 ### `J` Matrix
 - A symbolic $N \times N$ **antisymmetric Poisson matrix**:
@@ -52,12 +52,12 @@ model = HamLorenz(N=9, K=2, xi=[1, 2])
 casimirs = model.determine_casimirs()
 
 for c in casimirs:
-    print("Casimir vector:", c)
+    print("Casimir coefficients:", c)
 ```
 
 ---
 
 ## Interpretation
 
-- The number of returned vectors equals the **dimension of the nullspace** of $J$, i.e., the number of **independent Casimirs**.
-- These play a crucial role in understanding the **integrability** and **geometric structure** of the system.
+- The number of returned vectors equals the **dimension of the nullspace** of $J$, i.e., the number of **independent Casimir invariants**.
+- These play a crucial role in understanding the **geometric structure** of the system.
