@@ -7,7 +7,7 @@ Integrates the system's equations of motion from time `0` to `tf` using either s
 ## Parameters
 
 * `tf`: Final time of integration.
-* `x`: Initial condition vector.
+* `x`: Initial condition vector. See [`generate_initial_conditions`](https://github.com/cchandre/HamLorenz/wiki/generate_initial_conditions) for a function to generate initial conditions compatible with the energy and Casimir invariants constraints.
 * `t_eval`: Optional array of time points to store in the output.
 * `events`: Optional event functions to monitor during integration.
 * `method`: Integration method (`'RK45'`, or custom methods defined in `METHODS`).
