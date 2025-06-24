@@ -16,7 +16,10 @@ The following variables are saved in the `.mat` file:
 * `t`: Time array (`sol.t`).
 * `X`: State variables (first `N` rows of `sol.y`, transposed).
 * `Xs`: Desymmetrized state variables, transposed.
+* `Y`: State variables $Y=\phi(X)$.
+* `Ys`: Desymmetrized `Y`.
 * `Casimirs`: Casimir invariants (`self.casimir_coeffs`).
+* `phi`: (str) Matlab function corresponding to the function $\phi(x)$ used in the computations. 
 * `date`: Current date.
 * `author`: Hardcoded as `'cristel.chandre@cnrs.fr'`.
 
