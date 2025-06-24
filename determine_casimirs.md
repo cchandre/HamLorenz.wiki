@@ -40,7 +40,7 @@ List[np.ndarray]  # each of shape (N,)
 
 ## Notes
 
-- **Casimirs** are functionals $C(\mathbf{x})$ such that $ \{ C, f \} = 0$ for any $f$. Here, this means $J \cdot \nabla C = 0$.
+- **Casimirs** are functionals $C(\mathbf{x})$ such that {*C*,*f*} = 0 for any $f$. Here, this means $J \cdot \nabla C = 0$.
 - The method relies on **symbolic computation** via `SymPy`, followed by conversion to `NumPy` for practical use.
 
 ---
