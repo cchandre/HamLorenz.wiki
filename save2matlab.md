@@ -30,5 +30,4 @@ The following variables are saved in the `.mat` file:
 
 ## Notes
 
-* Assumes `self.N` defines the dimension of the physical state.
-* `self.desymmetrize` is used to obtain symmetric-reduced data.
+* [`self.desymmetrize`](https://github.com/cchandre/HamLorenz/wiki/desymmetrize) is used to obtain symmetric-reduced data.
