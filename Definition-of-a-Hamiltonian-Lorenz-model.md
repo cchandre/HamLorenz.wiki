@@ -9,6 +9,15 @@ hl = HamLorenz(100, phi=sp.sinh(x))
 
 NB: It is important to specify that the SymPy variable `x` is real. 
 
+---
+### Parameters
+
+* `N`: number of spatial nodes in the Hamiltonian Lorenz model
+* `K`: length of spatial correlation (integer)
+* `xi`: correlation coefficients (array of size `K`)
+* `f` : (optional) function defining the equations of motion of the Hamiltonian Lorenz model 
+* `phi`: (optional) function defining the Casimir invariant density (and consequently `f` is derived from `phi` as $f(x)\phi\prime(x)=1$); default is a cubic function $\phi(x)=x + x^3/3$.
+
 
 If provided, `f` and `phi` must be [SymPy](https://www.sympy.org/en/index.html) expressions. The model requires computing the inverse of the function $\phi$. This is done in two steps:
 
