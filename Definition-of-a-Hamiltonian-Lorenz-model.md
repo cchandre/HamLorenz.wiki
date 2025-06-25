@@ -3,8 +3,12 @@
 A custom **Hamiltonian Lorenz** model can be defined by specifying either `f`, `phi`, or both (if they are mathematically compatible, i.e., $f(x)\phi\prime(x)=1$) when creating an instance of the class. For example:
 
 ```python
+x = sp.Symbol('x', real=True)
 hl = HamLorenz(100, phi=sp.sinh(x))
 ```
+
+NB: It is important to specify that the SymPy variable `x` is real. 
+
 
 If provided, `f` and `phi` must be [SymPy](https://www.sympy.org/en/index.html) expressions. The model requires computing the inverse of the function $\phi$. This is done in two steps:
 
