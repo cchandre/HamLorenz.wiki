@@ -6,10 +6,10 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 
 ## Parameters
 
-* `N`: Dimension of the state vector.
-* `energy`: Desired energy (default: 1).
+* `energy`: Desired energy.
 * `casimirs`: Single value or array of Casimir targets (default: 0).
-* `ntry`: maximum numbers of trials before an error is generated (default: 5)
+* `xmin`, `xmax`: (optional) Minimum and maximum values for each node (default: &plusmn; sqrt(2 * energy))
+* `ntry`: (optional) maximum numbers of trials before an error is generated (default: 5)
 
 ## How It Works
 
