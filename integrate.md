@@ -29,7 +29,7 @@ Methods include:
 
 ## Outputs
 
-* `sol`: A `Bunch` object (as returned by `solve_ivp`), containing `t`, `y`, and optionally `t_events` and `y_events`.
+* `sol`: A bunch object (as returned by `solve_ivp`), containing `t`, `y`, and optionally `t_events` and `y_events`.
 
 ## Notes
 
