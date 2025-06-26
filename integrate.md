@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Integrates the system's equations of motion from time `0` to `tf` using either standard or custom numerical solvers.
+Integrates the equations of motion of the Hamiltonian Lorenz system, from time `0` to `tf` using either standard or custom numerical solvers.
 
 ## Parameters
 
