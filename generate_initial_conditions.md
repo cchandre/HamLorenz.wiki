@@ -14,6 +14,8 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 
 ## How It Works
 
+For each initial condition x:  
+
 1. Creates a random normalized vector scaled to match the target energy.
 2. Sets up equality constraints:
    * `self.hamiltonian(x) == energy`, i.e., $H(x)=\sum_{n=0}^{N-1} x_n^2/2 = E$ 
@@ -22,7 +24,7 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 
 ## Returns
 
-* `x`: A state vector satisfying energy and Casimir constraints.
+* `x`: A state vector or an array of state vectors satisfying energy and Casimir constraints.
 
 ## Raises
 
