@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Generates an initial state `x` for a Hamiltonian system that satisfies a given energy and specified Casimir invariants using constrained optimization.
+Generates an initial state `x` (or a collection of initial states) for a Hamiltonian system that satisfies a given energy and specified Casimir invariants using constrained optimization.
 
 ## Parameters
 
@@ -14,7 +14,7 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 
 ## How It Works
 
-For each initial condition x:  
+For each initial condition `x`:  
 
 1. Creates a random normalized vector scaled to match the target energy.
 2. Sets up equality constraints:
