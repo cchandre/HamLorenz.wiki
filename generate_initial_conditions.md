@@ -10,6 +10,7 @@ Generates an initial state `x` for a Hamiltonian system that satisfies a given e
 * `casimirs`: Single value or array of Casimir targets (default: 0).
 * `xmin`, `xmax`: (optional) Minimum and maximum values for each node (default: &plusmn; sqrt(2 * energy))
 * `ntry`: (optional) maximum numbers of trials before an error is generated (default: 5)
+* `ntraj`: (optional) number of initial conditions to be generated (default: 1)
 
 ## How It Works
 
