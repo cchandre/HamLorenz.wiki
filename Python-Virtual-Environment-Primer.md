@@ -17,19 +17,19 @@ This guide helps you create and activate an isolated Python environment using `v
 
 ## 1. Create a Virtual Environment
 
-Open a terminal or command prompt in your project directory and run:
+To create a virtual environment (named `scicomp_env`, though you can choose any name), open a terminal or command prompt in your project directory and run the following command:
 
 ### 💻 Windows
 ```bash
-python -m venv venv
+python -m venv scicomp_env
 ```
 
 ### 🍎 macOS / 🐧 Linux
 ```bash
-python3 -m venv venv
+python3 -m venv scicomp_env
 ```
 
-This creates a subdirectory called `venv/` that contains the isolated Python interpreter and dependencies.
+This creates a subdirectory called `scicomp_env/` that contains the isolated Python interpreter and dependencies.
 
 ---
 
@@ -37,12 +37,12 @@ This creates a subdirectory called `venv/` that contains the isolated Python int
 
 ### 💻 Windows (Command Prompt)
 ```cmd
-venv\Scripts\activate
+scicomp_env\Scripts\activate
 ```
 
 ### 💻 Windows (PowerShell)
 ```powershell
-venv\Scripts\Activate.ps1
+scicomp_env\Scripts\Activate.ps1
 ```
 
 > **Note:** If you get an execution policy error in PowerShell, run:
@@ -52,10 +52,10 @@ venv\Scripts\Activate.ps1
 
 ### 🍎 macOS / 🐧 Linux
 ```bash
-source venv/bin/activate
+source scicomp_env/bin/activate
 ```
 
-When activated, your shell prompt will prefix with `(venv)`.
+When activated, your shell prompt will prefix with `(scicomp_env)`.
 
 ---
 
@@ -63,9 +63,9 @@ When activated, your shell prompt will prefix with `(venv)`.
 
 Once the environment is active:
 
-- Install packages with `pip`:
+- Install packages with `pip`, e.g., `HamLorenz`:
   ```bash
-  pip install numpy pandas
+  pip install hamlorenz
   ```
 
 - These packages will be isolated to the virtual environment.
@@ -102,6 +102,6 @@ pip install -r requirements.txt
 
 ## Additional Notes
 
-- You can safely delete the `venv/` folder to remove the environment.
-- IDEs like **VS Code** automatically detect and use the `venv` if placed in your project folder.
-- For project-based work, it's good practice to include the `venv/` folder in your `.gitignore`.
+- You can safely delete the `scicomp_env/` folder to remove the environment.
+- IDEs like **VS Code** automatically detect and use the `scicomp_env` if placed in your project folder.
+- For project-based work, it is good practice to include the `scicomp_env/` folder in your `.gitignore`.
