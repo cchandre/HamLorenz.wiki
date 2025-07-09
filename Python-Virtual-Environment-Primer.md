@@ -4,7 +4,7 @@ This guide helps you create and activate an isolated Python environment using `v
 
 ---
 
-## ✅ Prerequisites
+## Prerequisites
 
 - **Python 3.x** installed (preferably 3.6+)
 - `venv` module is included by default with Python 3.3+
