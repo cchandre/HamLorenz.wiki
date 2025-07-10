@@ -8,6 +8,7 @@ The file [example4.py](https://github.com/cchandre/HamLorenz/blob/main/Examples/
 
 The file [example5.py](https://github.com/cchandre/HamLorenz/blob/main/Examples/example5.py) simulates and analyzes a Hamiltonian Lorenz model with Casimir $\phi(x) = x + a x^2 + b x^3$. It computes statistical and topological properties such as PDFs, kurtosis, and Euler characteristics of excursion sets to compare the system's behavior with Gaussian reference fields.
 
+The file [example6.py](https://github.com/cchandre/HamLorenz/blob/main/Examples/example6.py) simulates and compares the dynamics of two Hamiltonian Lorenz models—one based on a cubic Casimir and the other on a regularized hyperbolic sine Casimir—by integrating their equations, analyzing time series, PDFs, and optionally computing Lyapunov exponents.
 
 
 ```python
